@@ -1,0 +1,89 @@
+:root {
+  --bg: #0b0820;
+  --bg-2: #1a1240;
+  --ink: #f4f1ff;
+  --muted: #b9b2e0;
+  --cyan: #5ad1ff;
+  --purple: #b36bff;
+  --gold: #ffd23f;
+  --green: #6dff8a;
+  --pink: #ff6bb5;
+  --red: #ff3355;
+  --pixel-font: "Press Start 2P", ui-monospace, monospace;
+  --body-font: "Pixelify Sans", ui-rounded, system-ui, sans-serif;
+  color-scheme: dark;
+}
+
+* { box-sizing: border-box; }
+html, body, #root { height: 100%; margin: 0; }
+body {
+  background: var(--bg);
+  color: var(--ink);
+  font-family: var(--body-font);
+  -webkit-font-smoothing: antialiased;
+  font-variant-ligatures: none; /* Pixelify Sans turns "fi" into a glyph that reads like "A" */
+}
+
+/* Twinkly starfield, reused by the deck and home page */
+.space-bg {
+  background-color: var(--bg);
+  background-image:
+    radial-gradient(1px 1px at 10% 20%, #fff 50%, transparent 51%),
+    radial-gradient(1px 1px at 30% 80%, #fff 50%, transparent 51%),
+    radial-gradient(2px 2px at 55% 35%, #cdeaff 50%, transparent 51%),
+    radial-gradient(1px 1px at 75% 60%, #fff 50%, transparent 51%),
+    radial-gradient(2px 2px at 90% 15%, #ffe9a8 50%, transparent 51%),
+    radial-gradient(1px 1px at 20% 55%, #fff 50%, transparent 51%),
+    radial-gradient(1px 1px at 65% 90%, #fff 50%, transparent 51%),
+    radial-gradient(ellipse at 20% 0%, #2b1a6b 0%, transparent 55%),
+    radial-gradient(ellipse at 100% 100%, #3a0f4f 0%, transparent 50%);
+  background-size: 300px 300px, 260px 260px, 420px 420px, 340px 340px, 500px 500px, 220px 220px, 380px 380px, 100% 100%, 100% 100%;
+  animation: drift 120s linear infinite;
+}
+@keyframes drift {
+  to { background-position: -600px 0, -520px 0, -420px 0, -680px 0, -500px 0, -440px 0, -760px 0, 0 0, 0 0; }
+}
+
+.pixel-title {
+  font-family: var(--pixel-font);
+  color: var(--gold);
+  text-shadow: 0.08em 0.08em 0 #b3410e, 0.16em 0.16em 0 #3a0f4f;
+  letter-spacing: 0.04em;
+  margin: 0;
+}
+
+.pixel-btn {
+  display: inline-block;
+  font-family: var(--pixel-font);
+  font-size: 0.9rem;
+  color: var(--bg);
+  background: var(--cyan);
+  padding: 0.9em 1.2em;
+  text-decoration: none;
+  border: none;
+  cursor: pointer;
+  box-shadow: 0 -4px 0 0 #2a7fbf inset, 4px 4px 0 0 #000;
+}
+.pixel-btn:hover { background: #8de2ff; }
+.pixel-btn:active { transform: translate(2px, 2px); box-shadow: 0 -4px 0 0 #2a7fbf inset, 2px 2px 0 0 #000; }
+
+.bob { animation: bob 1.6s steps(4) infinite; }
+.bob-late { animation-delay: -0.8s; }
+@keyframes bob { 50% { transform: translateY(-8%); } }
+
+.home {
+  min-height: 100%;
+  display: grid;
+  place-content: center;
+  justify-items: center;
+  gap: 1.5rem;
+  padding: 1rem;
+  text-align: center;
+}
+.home .pixel-title { font-size: clamp(1.4rem, 6vw, 3.5rem); }
+.home-heroes { display: flex; gap: 2rem; }
+.home-sub { color: var(--muted); font-size: 1.25rem; margin: 0; }
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { animation: none !important; transition: none !important; }
+}
