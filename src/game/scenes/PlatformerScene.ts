@@ -424,25 +424,26 @@ export class PlatformerScene extends Phaser.Scene {
     if (now < this.nextShotAt) return;
     const over = this.power?.kind === "overcharge";
     const isLeica = this.hero.id === "leica";
-    this.nextShotAt = now + (isLeica ? 420 : 280) * (over ? 0.45 : 1);
+    this.nextShotAt = now + 280 * (over ? 0.45 : 1); // same fire rate for both heroes
     const x = this.player.x + this.facing * 18;
     const y = this.player.y + 2;
     const shot = this.shots.create(x, y, isLeica ? "bark" : "zap") as Shot;
     shot.setDepth(12).setFlipX(this.facing < 0);
     (shot.body as Body).setAllowGravity(false);
-    shot.setVelocityX(this.facing * (isLeica ? 260 : 430));
-    shot.dmg = (isLeica ? 2 : 1) + (over ? 1 : 0);
+    shot.setVelocityX(this.facing * (isLeica ? 400 : 430));
+    shot.dmg = 1 + (over ? 1 : 0);
     shot.pierce = isLeica;
     shot.hitSet = new Set();
     if (over) shot.setTint(0xffd23f);
     if (isLeica) {
       shot.setScale(0.8);
-      this.tweens.add({ targets: shot, scale: 1.6, alpha: 0.2, duration: 300 });
+      this.tweens.add({ targets: shot, scale: 1.4, duration: 800 });
+      this.tweens.add({ targets: shot, alpha: 0.55, duration: 800, ease: "Quad.easeIn" });
       sfx.bark();
     } else {
       sfx.zap();
     }
-    this.time.delayedCall(isLeica ? 300 : 750, () => shot.destroy());
+    this.time.delayedCall(isLeica ? 800 : 750, () => shot.destroy()); // both reach ~320px
   }
 
   private updateEnemies(time: number, dt: number) {

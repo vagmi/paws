@@ -23,7 +23,7 @@ export const HEROES: Record<HeroId, HeroStats> = {
     jump: 350,
     airJumps: 0,
     attack: "Static Bark",
-    attackInfo: "Short-range electric shockwave. Hits hard and goes through enemies!",
+    attackInfo: "Long-range electric shockwave that zaps through enemies!",
     color: "#5ad1ff",
   },
   felicette: {
