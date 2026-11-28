@@ -321,3 +321,12 @@
 }
 .notes strong { color: var(--gold); }
 .notes-hint { display: block; margin-top: 8px; font-size: 13px; color: var(--muted); }
+
+/* Last slide: QR code + link to the game */
+.play-row { display: flex; align-items: center; gap: 3cqw; }
+.qr { display: block; line-height: 0; box-shadow: 0 0 0 0.4cqw var(--gold), 0.8cqw 0.8cqw 0 0.4cqw #000; }
+.qr svg { width: 12cqw; height: 12cqw; image-rendering: pixelated; }
+.play-text { display: flex; flex-direction: column; align-items: flex-start; gap: 1cqw; text-align: left; }
+.play-kicker { font-size: 2.4cqw; }
+.play-link { font-family: var(--pixel-font); font-size: 2.6cqw; color: var(--cyan); text-decoration: none; text-shadow: 0.25cqw 0.25cqw 0 #1d3f8f; }
+.play-link:hover { color: var(--gold); }

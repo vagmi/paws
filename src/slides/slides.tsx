@@ -1,8 +1,11 @@
 import type { ComponentType } from "react";
+import { QRCodeSVG } from "qrcode.react";
 import { PixelSprite } from "../art/PixelSprite";
 import { felicette, leica } from "../art/sprites";
 
 export const PRESENTER = "Shreyasee";
+const GAME_HOST = "paws.vagmi.ca";
+const GAME_URL = `https://${GAME_HOST}`;
 
 export type Slide = {
   Body: ComponentType;
@@ -196,10 +199,18 @@ export const slides: Slide[] = [
           <h1 className="pixel-title mid">THANK YOU!</h1>
           <PixelSprite sprite={felicette} size="9cqw" className="bob bob-late" flip />
         </div>
-        <p className="lead">Now let's go fix some wormholes! 🌀</p>
+        <div className="play-row">
+          <a className="qr" href={GAME_URL} target="_blank" rel="noreferrer" aria-label={`Play at ${GAME_HOST}`}>
+            <QRCodeSVG value={GAME_URL} size={256} marginSize={2} level="M" fgColor="#0b0820" bgColor="#ffffff" />
+          </a>
+          <div className="play-text">
+            <p className="play-kicker">Scan to play Paws N Portals! 🌀</p>
+            <a className="play-link" href={GAME_URL} target="_blank" rel="noreferrer">{GAME_HOST}</a>
+          </div>
+        </div>
       </>
     ),
     notes:
-      "You can be an imagineer too! Just be curious, imagine wildly, and build it. Thank you for listening! Now who wants to play Paws N Portals and fix some wormholes?",
+      "You can be an imagineer too! Just be curious, imagine wildly, and build it. Thank you for listening! You can play my game right now: just scan the QR code, or go to paws dot vagmi dot C A!",
   },
 ];
