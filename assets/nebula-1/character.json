@@ -1,0 +1,25 @@
+{
+  "version": 1,
+  "name": "nebula-1",
+  "spec": {
+    "kind": "scene",
+    "subject": "deep space background with a colorful purple and blue nebula and scattered stars, no planets, no ships, no characters",
+    "size": 480,
+    "view": "side",
+    "style": "chunky16",
+    "proportions": "default",
+    "aspect": "16:9",
+    "effects": [],
+    "effectColor": "#ffd479",
+    "description": "an expansive deep space landscape illuminated by a vibrant swirling purple and blue nebula scattered with countless glowing star clusters, framed in a wide cinematic composition under dramatic starlight, dominated by deep violet, electric blue, and pitch black, evoking a tranquil and awe-inspiring mood with the dense glowing nebula cloud serving as the central focal point"
+  },
+  "prompt": "chunky 16-bit pixel-art illustration of an expansive deep space landscape illuminated by a vibrant swirling purple and blue nebula scattered with countless glowing star clusters, framed in a wide cinematic composition under dramatic starlight, dominated by deep violet, electric blue, and pitch black, evoking a tranquil and awe-inspiring mood with the dense glowing nebula cloud serving as the central focal point, simplified shapes, high contrast, a story cutscene for a video game, wide cinematic 16:9 landscape composition, full-bleed scene that fills the entire frame edge to edge, detailed environment, clear focal point, strong readable silhouettes, rich but limited palette, crisp pixel clusters, absolutely no text: no letters, no words, no numbers, no captions, no titles, no speech bubbles, no signs with writing, no UI, no logo, no watermark, no signature, no border, no frame",
+  "model": "nano-banana",
+  "createdAt": "2026-11-28T15:09:51.383Z",
+  "candidates": [
+    "candidates/c0.png",
+    "candidates/c1.png"
+  ],
+  "picked": 1,
+  "warnings": []
+}

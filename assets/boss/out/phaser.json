@@ -1,0 +1,18 @@
+{
+  "version": 1,
+  "engine": "phaser@4",
+  "key": "boss",
+  "kind": "monster",
+  "image": "sprite.png",
+  "width": 74,
+  "height": 96,
+  "body": {
+    "width": 72,
+    "height": 94,
+    "offsetX": 1,
+    "offsetY": 1
+  },
+  "flipX": false,
+  "animations": [],
+  "effects": []
+}

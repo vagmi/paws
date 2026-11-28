@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "name": "pu-shield",
+  "spec": {
+    "kind": "item",
+    "subject": "orb",
+    "size": 20,
+    "view": "side",
+    "style": "chunky16",
+    "proportions": "default",
+    "details": "blue bubble shield orb",
+    "effects": [
+      "glow-pulse",
+      "float"
+    ],
+    "effectColor": "#7df9ff",
+    "description": "a translucent azure energy orb enclosed within a shimmering sapphire barrier ring, featuring a bright cyan core and faint white highlight sparkles"
+  },
+  "prompt": "chunky 16-bit pixel-art game sprite, simplified shapes, high contrast of a translucent azure energy orb enclosed within a shimmering sapphire barrier ring, featuring a bright cyan core and faint white highlight sparkles, single isolated game item in side view, not held by anyone, nothing else in the frame, very simple readable silhouette, large features, thick dark outline, single item centered with margin on a solid flat magenta background (#FF00FF), no shadow, no ground, no text, no border, square composition",
+  "model": "nano-banana",
+  "createdAt": "2026-11-28T15:09:44.051Z",
+  "candidates": [
+    "candidates/c0.png",
+    "candidates/c1.png"
+  ],
+  "picked": 0,
+  "warnings": []
+}

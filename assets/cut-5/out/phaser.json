@@ -1,0 +1,18 @@
+{
+  "version": 1,
+  "engine": "phaser@4",
+  "key": "cut-5",
+  "kind": "scene",
+  "image": "sprite.png",
+  "width": 320,
+  "height": 180,
+  "body": {
+    "width": 320,
+    "height": 180,
+    "offsetX": 0,
+    "offsetY": 0
+  },
+  "flipX": false,
+  "animations": [],
+  "effects": []
+}

@@ -1,0 +1,25 @@
+{
+  "version": 1,
+  "name": "cut-5",
+  "spec": {
+    "kind": "scene",
+    "subject": "evil purple squids inside glass jars of glowing green goo piloting giant mining spaceships that drill into a planet",
+    "size": 320,
+    "view": "side",
+    "style": "chunky16",
+    "proportions": "default",
+    "aspect": "16:9",
+    "effects": [],
+    "effectColor": "#ffd479",
+    "description": "an ominous wide landscape of a dark rocky planet under a violet sky, where colossal industrial mining spaceships with glowing green glass pilot chambers drill into the crust, housing menacing purple squids inside, lit by eerie emerald and magenta luminescence, dominated by deep purple, toxic green, and charcoal gray, creating a sinister and oppressive mood with the massive drilling rig as the clea"
+  },
+  "prompt": "chunky 16-bit pixel-art illustration of an ominous wide landscape of a dark rocky planet under a violet sky, where colossal industrial mining spaceships with glowing green glass pilot chambers drill into the crust, housing menacing purple squids inside, lit by eerie emerald and magenta luminescence, dominated by deep purple, toxic green, and charcoal gray, creating a sinister and oppressive mood with the massive drilling rig as the clea, simplified shapes, high contrast, a story cutscene for a video game, wide cinematic 16:9 landscape composition, full-bleed scene that fills the entire frame edge to edge, detailed environment, clear focal point, strong readable silhouettes, rich but limited palette, crisp pixel clusters, absolutely no text: no letters, no words, no numbers, no captions, no titles, no speech bubbles, no signs with writing, no UI, no logo, no watermark, no signature, no border, no frame",
+  "model": "nano-banana",
+  "createdAt": "2026-11-28T15:09:58.200Z",
+  "candidates": [
+    "candidates/c0.png",
+    "candidates/c1.png"
+  ],
+  "picked": 0,
+  "warnings": []
+}

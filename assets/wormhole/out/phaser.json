@@ -1,0 +1,18 @@
+{
+  "version": 1,
+  "engine": "phaser@4",
+  "key": "wormhole",
+  "kind": "item",
+  "image": "sprite.png",
+  "width": 49,
+  "height": 48,
+  "body": {
+    "width": 46,
+    "height": 46,
+    "offsetX": 1,
+    "offsetY": 1
+  },
+  "flipX": false,
+  "animations": [],
+  "effects": []
+}

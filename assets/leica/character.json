@@ -1,0 +1,25 @@
+{
+  "version": 1,
+  "name": "leica",
+  "spec": {
+    "kind": "quadruped",
+    "subject": "pug",
+    "size": 48,
+    "view": "side",
+    "style": "chunky16",
+    "proportions": "default",
+    "details": "fawn pug, black face mask, light-blue nanotech space suit with a yellow lightning badge, clear round bubble space helmet",
+    "effects": [],
+    "effectColor": "#ffd479",
+    "description": "an adorable fawn pug dog with a black face mask and a tightly curled tail, wearing a light-blue nanotech space suit featuring a yellow lightning badge, encased inside a clear round bubble space helmet"
+  },
+  "prompt": "chunky 16-bit pixel-art game sprite, simplified shapes, high contrast of an adorable fawn pug dog with a black face mask and a tightly curled tail, wearing a light-blue nanotech space suit featuring a yellow lightning badge, encased inside a clear round bubble space helmet, full body in strict side view facing right, standing on all fours, all four legs clearly separated with visible background gaps between them, all paws touching the ground, very simple readable silhouette, large features, thick dark outline, single character centered with margin on a solid flat magenta background (#FF00FF), no shadow, no ground, no text, no border, square composition",
+  "model": "nano-banana",
+  "createdAt": "2026-11-28T15:09:44.047Z",
+  "candidates": [
+    "candidates/c0.png",
+    "candidates/c1.png"
+  ],
+  "picked": 0,
+  "warnings": []
+}

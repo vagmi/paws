@@ -1,0 +1,25 @@
+{
+  "version": 1,
+  "name": "cut-7",
+  "spec": {
+    "kind": "scene",
+    "subject": "a pug in a light blue space suit and a grey cat in a purple space suit, both with bubble helmets, jumping happily for jo",
+    "size": 320,
+    "view": "side",
+    "style": "chunky16",
+    "proportions": "default",
+    "aspect": "16:9",
+    "effects": [],
+    "effectColor": "#ffd479",
+    "description": "an eager pug in a light blue space suit and a joyful grey cat in a purple space suit floating in zero gravity inside a dark spacecraft cabin with glowing blue control panels, illuminated by soft turquoise console light, dominated by deep blue, violet, and silver, creating a playful and wondrous mood with the two helmeted pets as the central focal point"
+  },
+  "prompt": "chunky 16-bit pixel-art illustration of an eager pug in a light blue space suit and a joyful grey cat in a purple space suit floating in zero gravity inside a dark spacecraft cabin with glowing blue control panels, illuminated by soft turquoise console light, dominated by deep blue, violet, and silver, creating a playful and wondrous mood with the two helmeted pets as the central focal point, simplified shapes, high contrast, a story cutscene for a video game, wide cinematic 16:9 landscape composition, full-bleed scene that fills the entire frame edge to edge, detailed environment, clear focal point, strong readable silhouettes, rich but limited palette, crisp pixel clusters, absolutely no text: no letters, no words, no numbers, no captions, no titles, no speech bubbles, no signs with writing, no UI, no logo, no watermark, no signature, no border, no frame",
+  "model": "nano-banana",
+  "createdAt": "2026-11-28T15:10:59.808Z",
+  "candidates": [
+    "candidates/c0.png",
+    "candidates/c1.png"
+  ],
+  "picked": 0,
+  "warnings": []
+}

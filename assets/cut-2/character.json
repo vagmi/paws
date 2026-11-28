@@ -1,0 +1,25 @@
+{
+  "version": 1,
+  "name": "cut-2",
+  "spec": {
+    "kind": "scene",
+    "subject": "a small fawn pug and a grey cat sneaking through a giant glowing AI server room full of blinking computer racks",
+    "size": 320,
+    "view": "side",
+    "style": "chunky16",
+    "proportions": "default",
+    "aspect": "16:9",
+    "effects": [],
+    "effectColor": "#ffd479",
+    "description": "an epic wide landscape at night showing a tiny fawn pug and a grey cat creeping together across a dark floor, dwarfed by towering black computer racks blinking with neon teal and hot pink LED lights, casting dramatic cybernetic shadows, moody atmosphere, teal and magenta and charcoal dominant colors, with the low-slung glowing servers as the central illuminated focal point"
+  },
+  "prompt": "chunky 16-bit pixel-art illustration of an epic wide landscape at night showing a tiny fawn pug and a grey cat creeping together across a dark floor, dwarfed by towering black computer racks blinking with neon teal and hot pink LED lights, casting dramatic cybernetic shadows, moody atmosphere, teal and magenta and charcoal dominant colors, with the low-slung glowing servers as the central illuminated focal point, simplified shapes, high contrast, a story cutscene for a video game, wide cinematic 16:9 landscape composition, full-bleed scene that fills the entire frame edge to edge, detailed environment, clear focal point, strong readable silhouettes, rich but limited palette, crisp pixel clusters, absolutely no text: no letters, no words, no numbers, no captions, no titles, no speech bubbles, no signs with writing, no UI, no logo, no watermark, no signature, no border, no frame",
+  "model": "nano-banana",
+  "createdAt": "2026-11-28T15:09:57.507Z",
+  "candidates": [
+    "candidates/c0.png",
+    "candidates/c1.png"
+  ],
+  "picked": 1,
+  "warnings": []
+}

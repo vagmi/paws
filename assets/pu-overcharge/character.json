@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "name": "pu-overcharge",
+  "spec": {
+    "kind": "item",
+    "subject": "powerup",
+    "size": 20,
+    "view": "side",
+    "style": "chunky16",
+    "proportions": "default",
+    "details": "yellow lightning bolt",
+    "effects": [
+      "glow-pulse",
+      "float"
+    ],
+    "effectColor": "#ffd479",
+    "description": "an armored metal power-up capsule with swept-back steel wings, a pulsing cyan core, and a bold yellow lightning bolt emblazoned across the front"
+  },
+  "prompt": "chunky 16-bit pixel-art game sprite, simplified shapes, high contrast of an armored metal power-up capsule with swept-back steel wings, a pulsing cyan core, and a bold yellow lightning bolt emblazoned across the front, single isolated game item in side view, not held by anyone, nothing else in the frame, very simple readable silhouette, large features, thick dark outline, single item centered with margin on a solid flat magenta background (#FF00FF), no shadow, no ground, no text, no border, square composition",
+  "model": "nano-banana",
+  "createdAt": "2026-11-28T15:09:44.048Z",
+  "candidates": [
+    "candidates/c0.png",
+    "candidates/c1.png"
+  ],
+  "picked": 0,
+  "warnings": []
+}

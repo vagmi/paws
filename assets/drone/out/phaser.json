@@ -1,0 +1,25 @@
+{
+  "version": 1,
+  "engine": "phaser@4",
+  "key": "drone",
+  "kind": "monster",
+  "image": "sprite.png",
+  "width": 28,
+  "height": 22,
+  "body": {
+    "width": 26,
+    "height": 19,
+    "offsetX": 1,
+    "offsetY": 1
+  },
+  "flipX": false,
+  "animations": [],
+  "effects": [
+    {
+      "id": "hit-flash"
+    },
+    {
+      "id": "float"
+    }
+  ]
+}

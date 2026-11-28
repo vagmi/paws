@@ -1,0 +1,46 @@
+{
+  "version": 1,
+  "engine": "phaser@4",
+  "key": "felicette",
+  "kind": "quadruped",
+  "image": "sprite.png",
+  "width": 48,
+  "height": 48,
+  "body": {
+    "width": 33,
+    "height": 31,
+    "offsetX": 6,
+    "offsetY": 8
+  },
+  "flipX": false,
+  "animations": [
+    {
+      "key": "idle",
+      "sheet": "idle-sheet.png",
+      "frameWidth": 48,
+      "frameHeight": 48,
+      "frames": 4,
+      "frameRate": 4,
+      "repeat": -1
+    },
+    {
+      "key": "walk",
+      "sheet": "walk-sheet.png",
+      "frameWidth": 48,
+      "frameHeight": 48,
+      "frames": 8,
+      "frameRate": 8,
+      "repeat": -1
+    },
+    {
+      "key": "gallop",
+      "sheet": "gallop-sheet.png",
+      "frameWidth": 48,
+      "frameHeight": 48,
+      "frames": 8,
+      "frameRate": 12,
+      "repeat": -1
+    }
+  ],
+  "effects": []
+}

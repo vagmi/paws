@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "name": "drone",
+  "spec": {
+    "kind": "monster",
+    "subject": "drone",
+    "size": 28,
+    "view": "side",
+    "style": "chunky16",
+    "proportions": "default",
+    "details": "small grey metal mining drone with one big red scanner eye",
+    "effects": [
+      "hit-flash",
+      "float"
+    ],
+    "effectColor": "#ffd479",
+    "description": "an armored grey metal disc-shaped mining drone featuring a centered glowing crimson scanner eye, segmented mechanical landing skids, and industrial yellow hazard stripes along its outer rim"
+  },
+  "prompt": "chunky 16-bit pixel-art game sprite, simplified shapes, high contrast of an armored grey metal disc-shaped mining drone featuring a centered glowing crimson scanner eye, segmented mechanical landing skids, and industrial yellow hazard stripes along its outer rim, full body in side view facing left as a side-scroller enemy, compact, instantly readable silhouette, very simple readable silhouette, large features, thick dark outline, single monster centered with margin on a solid flat lime green background (#00FF00), no shadow, no ground, no text, no border, square composition",
+  "model": "nano-banana",
+  "createdAt": "2026-11-28T15:09:44.043Z",
+  "candidates": [
+    "candidates/c0.png",
+    "candidates/c1.png"
+  ],
+  "picked": 1,
+  "warnings": []
+}

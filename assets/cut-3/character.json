@@ -1,0 +1,25 @@
+{
+  "version": 1,
+  "name": "cut-3",
+  "spec": {
+    "kind": "scene",
+    "subject": "a surprised pug and a grey cat next to a little puddle by a giant power grid machine as huge blue electric sparks explod",
+    "size": 320,
+    "view": "side",
+    "style": "chunky16",
+    "proportions": "default",
+    "aspect": "16:9",
+    "effects": [],
+    "effectColor": "#ffd479",
+    "description": "an outdoor industrial power station at dusk with a startled tan pug and a grey cat staring wide-eyed near a small muddy puddle, illuminated by massive blue electrical arcs erupting from a towering metallic transformer, dominated by deep blue, muted grey, and warm amber tones, creating a tense and chaotic mood centered on the crackling energy burst"
+  },
+  "prompt": "chunky 16-bit pixel-art illustration of an outdoor industrial power station at dusk with a startled tan pug and a grey cat staring wide-eyed near a small muddy puddle, illuminated by massive blue electrical arcs erupting from a towering metallic transformer, dominated by deep blue, muted grey, and warm amber tones, creating a tense and chaotic mood centered on the crackling energy burst, simplified shapes, high contrast, a story cutscene for a video game, wide cinematic 16:9 landscape composition, full-bleed scene that fills the entire frame edge to edge, detailed environment, clear focal point, strong readable silhouettes, rich but limited palette, crisp pixel clusters, absolutely no text: no letters, no words, no numbers, no captions, no titles, no speech bubbles, no signs with writing, no UI, no logo, no watermark, no signature, no border, no frame",
+  "model": "nano-banana",
+  "createdAt": "2026-11-28T15:09:57.788Z",
+  "candidates": [
+    "candidates/c0.png",
+    "candidates/c1.png"
+  ],
+  "picked": 1,
+  "warnings": []
+}

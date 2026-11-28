@@ -1,0 +1,25 @@
+{
+  "version": 1,
+  "name": "felicette",
+  "spec": {
+    "kind": "quadruped",
+    "subject": "cat",
+    "size": 48,
+    "view": "side",
+    "style": "chunky16",
+    "proportions": "default",
+    "details": "dark grey cat, white muzzle and chest, bright green eyes, purple nanotech space suit, clear round bubble space helmet",
+    "effects": [],
+    "effectColor": "#ffd479",
+    "description": "an adventurous dark grey cat with a white muzzle and chest, striking bright green eyes, wearing a sleek purple nanotech space suit and a clear round bubble space helmet"
+  },
+  "prompt": "chunky 16-bit pixel-art game sprite, simplified shapes, high contrast of an adventurous dark grey cat with a white muzzle and chest, striking bright green eyes, wearing a sleek purple nanotech space suit and a clear round bubble space helmet, full body in strict side view facing right, standing on all fours, all four legs clearly separated with visible background gaps between them, all paws touching the ground, very simple readable silhouette, large features, thick dark outline, single character centered with margin on a solid flat pure blue background (#0000FF), no shadow, no ground, no text, no border, square composition",
+  "model": "nano-banana",
+  "createdAt": "2026-11-28T15:09:43.952Z",
+  "candidates": [
+    "candidates/c0.png",
+    "candidates/c1.png"
+  ],
+  "picked": 0,
+  "warnings": []
+}

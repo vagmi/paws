@@ -1,0 +1,25 @@
+{
+  "version": 1,
+  "name": "cut-4",
+  "spec": {
+    "kind": "scene",
+    "subject": "a pug in a light blue space suit and a grey cat in a purple space suit, both with bubble helmets, standing heroically in",
+    "size": 320,
+    "view": "side",
+    "style": "chunky16",
+    "proportions": "default",
+    "aspect": "16:9",
+    "effects": [],
+    "effectColor": "#ffd479",
+    "description": "an alien landscape with a heroic pug in a light blue space suit and a grey cat in a purple space suit, both wearing bubble helmets, standing on a cratered red dirt hill under a dark starry sky with a glowing green nebula, illuminated by a distant blue sun, dominated by crimson and deep violet, adventurous mood, with the two spacesuited animals as the central focal point"
+  },
+  "prompt": "chunky 16-bit pixel-art illustration of an alien landscape with a heroic pug in a light blue space suit and a grey cat in a purple space suit, both wearing bubble helmets, standing on a cratered red dirt hill under a dark starry sky with a glowing green nebula, illuminated by a distant blue sun, dominated by crimson and deep violet, adventurous mood, with the two spacesuited animals as the central focal point, simplified shapes, high contrast, a story cutscene for a video game, wide cinematic 16:9 landscape composition, full-bleed scene that fills the entire frame edge to edge, detailed environment, clear focal point, strong readable silhouettes, rich but limited palette, crisp pixel clusters, absolutely no text: no letters, no words, no numbers, no captions, no titles, no speech bubbles, no signs with writing, no UI, no logo, no watermark, no signature, no border, no frame",
+  "model": "nano-banana",
+  "createdAt": "2026-11-28T15:09:57.749Z",
+  "candidates": [
+    "candidates/c0.png",
+    "candidates/c1.png"
+  ],
+  "picked": 0,
+  "warnings": []
+}

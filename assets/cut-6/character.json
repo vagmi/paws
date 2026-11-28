@@ -1,0 +1,25 @@
+{
+  "version": 1,
+  "name": "cut-6",
+  "spec": {
+    "kind": "scene",
+    "subject": "a small spaceship flying toward a giant squid-shaped alien mothership inside a red nebula",
+    "size": 320,
+    "view": "side",
+    "style": "chunky16",
+    "proportions": "default",
+    "aspect": "16:9",
+    "effects": [],
+    "effectColor": "#ffd479",
+    "description": "an ancient red nebula framing a tiny silver spaceship drifting toward a colossal, tentacled squid-shaped alien mothership glowing with bioluminescent blue light, dominated by deep crimson, dark violet, and electric cyan, creating a moody, awe-inspiring atmosphere, with the miniature spacecraft serving as the central focal point"
+  },
+  "prompt": "chunky 16-bit pixel-art illustration of an ancient red nebula framing a tiny silver spaceship drifting toward a colossal, tentacled squid-shaped alien mothership glowing with bioluminescent blue light, dominated by deep crimson, dark violet, and electric cyan, creating a moody, awe-inspiring atmosphere, with the miniature spacecraft serving as the central focal point, simplified shapes, high contrast, a story cutscene for a video game, wide cinematic 16:9 landscape composition, full-bleed scene that fills the entire frame edge to edge, detailed environment, clear focal point, strong readable silhouettes, rich but limited palette, crisp pixel clusters, absolutely no text: no letters, no words, no numbers, no captions, no titles, no speech bubbles, no signs with writing, no UI, no logo, no watermark, no signature, no border, no frame",
+  "model": "nano-banana",
+  "createdAt": "2026-11-28T15:09:58.721Z",
+  "candidates": [
+    "candidates/c0.png",
+    "candidates/c1.png"
+  ],
+  "picked": 1,
+  "warnings": []
+}

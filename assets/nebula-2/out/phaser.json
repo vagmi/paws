@@ -1,0 +1,18 @@
+{
+  "version": 1,
+  "engine": "phaser@4",
+  "key": "nebula-2",
+  "kind": "scene",
+  "image": "sprite.png",
+  "width": 480,
+  "height": 270,
+  "body": {
+    "width": 480,
+    "height": 270,
+    "offsetX": 0,
+    "offsetY": 0
+  },
+  "flipX": false,
+  "animations": [],
+  "effects": []
+}

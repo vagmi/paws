@@ -1,0 +1,25 @@
+{
+  "version": 1,
+  "name": "nebula-2",
+  "spec": {
+    "kind": "scene",
+    "subject": "deep space background with a glowing red, orange and magenta nebula and scattered stars, no planets, no ships, no charac",
+    "size": 480,
+    "view": "side",
+    "style": "chunky16",
+    "proportions": "default",
+    "aspect": "16:9",
+    "effects": [],
+    "effectColor": "#ffd479",
+    "description": "an expansive deep space landscape illuminated by a glowing red, orange, and magenta nebula, with countless tiny scattered white stars twinkling against a pitch-black void, bathed in warm cosmic light, dominated by deep black, fiery red, and vibrant magenta, evoking a serene and infinite mood, with the swirling clouds of the nebula as the central focal point"
+  },
+  "prompt": "chunky 16-bit pixel-art illustration of an expansive deep space landscape illuminated by a glowing red, orange, and magenta nebula, with countless tiny scattered white stars twinkling against a pitch-black void, bathed in warm cosmic light, dominated by deep black, fiery red, and vibrant magenta, evoking a serene and infinite mood, with the swirling clouds of the nebula as the central focal point, simplified shapes, high contrast, a story cutscene for a video game, wide cinematic 16:9 landscape composition, full-bleed scene that fills the entire frame edge to edge, detailed environment, clear focal point, strong readable silhouettes, rich but limited palette, crisp pixel clusters, absolutely no text: no letters, no words, no numbers, no captions, no titles, no speech bubbles, no signs with writing, no UI, no logo, no watermark, no signature, no border, no frame",
+  "model": "nano-banana",
+  "createdAt": "2026-11-28T15:09:51.383Z",
+  "candidates": [
+    "candidates/c0.png",
+    "candidates/c1.png"
+  ],
+  "picked": 1,
+  "warnings": []
+}

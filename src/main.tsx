@@ -2,12 +2,11 @@ import { StrictMode } from "react";
 import { createRoot } from "react-dom/client";
 import { createBrowserRouter, Navigate } from "react-router";
 import { RouterProvider } from "react-router/dom";
-import { Home } from "./pages/Home";
 import { Deck } from "./slides/Deck";
 import "./index.css";
 
 const router = createBrowserRouter([
-  { path: "/", Component: Home },
+  { path: "/", lazy: async () => ({ Component: (await import("./App")).App }) },
   {
     path: "/slides",
     children: [

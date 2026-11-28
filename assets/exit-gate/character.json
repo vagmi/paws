@@ -1,0 +1,24 @@
+{
+  "version": 1,
+  "name": "exit-gate",
+  "spec": {
+    "kind": "obstacle",
+    "subject": "glowing cyan sci-fi teleporter warp gate archway",
+    "size": 48,
+    "view": "side",
+    "style": "chunky16",
+    "proportions": "default",
+    "effects": [],
+    "effectColor": "#ffd479",
+    "description": "an archway of dark grey metallic plates inset with glowing cyan energy coils, featuring a shimmering translucent plasma field filling the center opening and sharp angular geometric trim along the top edge"
+  },
+  "prompt": "chunky 16-bit pixel-art game sprite, simplified shapes, high contrast of an archway of dark grey metallic plates inset with glowing cyan energy coils, featuring a shimmering translucent plasma field filling the center opening and sharp angular geometric trim along the top edge, single isolated side-scroller obstacle seen straight from the side, solid, chunky, readable shape, nothing else in the frame, very simple readable silhouette, large features, thick dark outline, single obstacle centered with margin on a solid flat magenta background (#FF00FF), no shadow, no ground, no text, no border, square composition",
+  "model": "nano-banana",
+  "createdAt": "2026-11-28T15:09:51.383Z",
+  "candidates": [
+    "candidates/c0.png",
+    "candidates/c1.png"
+  ],
+  "picked": 1,
+  "warnings": []
+}

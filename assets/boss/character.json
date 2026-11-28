@@ -1,0 +1,24 @@
+{
+  "version": 1,
+  "name": "boss",
+  "spec": {
+    "kind": "monster",
+    "subject": "giant evil purple squid inside a huge reinforced glass jar with metal bands and a glowing red AI core on top",
+    "size": 96,
+    "view": "side",
+    "style": "chunky16",
+    "proportions": "default",
+    "effects": [],
+    "effectColor": "#ffd479",
+    "description": "an enormous malicious purple squid encased inside a heavy reinforced glass jar bound with bolted steel bands, topped with a pulsing crimson metallic AI core adorned with glowing warning lights"
+  },
+  "prompt": "chunky 16-bit pixel-art game sprite, simplified shapes, high contrast of an enormous malicious purple squid encased inside a heavy reinforced glass jar bound with bolted steel bands, topped with a pulsing crimson metallic AI core adorned with glowing warning lights, full body in side view facing left as a side-scroller enemy, compact, instantly readable silhouette, thick dark outlines around the whole body, single monster centered with margin on a solid flat lime green background (#00FF00), no shadow, no ground, no text, no border, square composition",
+  "model": "nano-banana",
+  "createdAt": "2026-11-28T15:09:43.950Z",
+  "candidates": [
+    "candidates/c0.png",
+    "candidates/c1.png"
+  ],
+  "picked": 0,
+  "warnings": []
+}

@@ -1,0 +1,18 @@
+{
+  "version": 1,
+  "engine": "phaser@4",
+  "key": "exit-gate",
+  "kind": "obstacle",
+  "image": "sprite.png",
+  "width": 38,
+  "height": 48,
+  "body": {
+    "width": 36,
+    "height": 46,
+    "offsetX": 1,
+    "offsetY": 1
+  },
+  "flipX": false,
+  "animations": [],
+  "effects": []
+}

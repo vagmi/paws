@@ -1,0 +1,24 @@
+{
+  "version": 1,
+  "name": "pu-jetpack",
+  "spec": {
+    "kind": "item",
+    "subject": "small rocket jetpack with orange flame",
+    "size": 20,
+    "view": "side",
+    "style": "chunky16",
+    "proportions": "default",
+    "effects": [],
+    "effectColor": "#ffd479",
+    "description": "a compact steel-gray metal rocket jetpack with twin vertical thrusters, dual dark straps, and a bright orange exhaust flame roaring from the bottom nozzles"
+  },
+  "prompt": "chunky 16-bit pixel-art game sprite, simplified shapes, high contrast of a compact steel-gray metal rocket jetpack with twin vertical thrusters, dual dark straps, and a bright orange exhaust flame roaring from the bottom nozzles, single isolated game item in side view, not held by anyone, nothing else in the frame, very simple readable silhouette, large features, thick dark outline, single item centered with margin on a solid flat magenta background (#FF00FF), no shadow, no ground, no text, no border, square composition",
+  "model": "nano-banana",
+  "createdAt": "2026-11-28T15:09:50.428Z",
+  "candidates": [
+    "candidates/c0.png",
+    "candidates/c1.png"
+  ],
+  "picked": 1,
+  "warnings": []
+}

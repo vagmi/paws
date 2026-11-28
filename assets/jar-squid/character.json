@@ -1,0 +1,24 @@
+{
+  "version": 1,
+  "name": "jar-squid",
+  "spec": {
+    "kind": "monster",
+    "subject": "grumpy purple squid floating inside a cracked glass jar full of glowing green goo",
+    "size": 40,
+    "view": "side",
+    "style": "chunky16",
+    "proportions": "default",
+    "effects": [],
+    "effectColor": "#ffd479",
+    "description": "an angry purple squid with narrowed eyes and drooping tentacles, floating inside a fractured glass jar filled with luminous glowing green goo, featuring jagged cracks and dripping liquid details"
+  },
+  "prompt": "chunky 16-bit pixel-art game sprite, simplified shapes, high contrast of an angry purple squid with narrowed eyes and drooping tentacles, floating inside a fractured glass jar filled with luminous glowing green goo, featuring jagged cracks and dripping liquid details, full body in side view facing left as a side-scroller enemy, compact, instantly readable silhouette, very simple readable silhouette, large features, thick dark outline, single monster centered with margin on a solid flat pure blue background (#0000FF), no shadow, no ground, no text, no border, square composition",
+  "model": "nano-banana",
+  "createdAt": "2026-11-28T15:09:44.043Z",
+  "candidates": [
+    "candidates/c0.png",
+    "candidates/c1.png"
+  ],
+  "picked": 1,
+  "warnings": []
+}
