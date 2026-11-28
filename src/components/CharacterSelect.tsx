@@ -4,11 +4,13 @@ import { sfx } from "../game/AudioManager";
 import type { HeroId } from "../game/EventBus";
 import { HEROES } from "../game/heroes";
 import { PixelHeart } from "./PixelHeart";
+import { useIsTouch } from "../useIsTouch";
 
 const ORDER: HeroId[] = ["leica", "felicette"];
 
 export function CharacterSelect({ onPick }: { onPick: (h: HeroId) => void }) {
   const [sel, setSel] = useState(0);
+  const isTouch = useIsTouch();
 
   useEffect(() => {
     function onKey(e: KeyboardEvent) {
@@ -50,12 +52,16 @@ export function CharacterSelect({ onPick }: { onPick: (h: HeroId) => void }) {
           );
         })}
       </div>
+      {isTouch ? (
+        <div className="controls-guide">Tap a hero to start! On screen: slide ◀ ▶ to move, JUMP and attack buttons.</div>
+      ) : (
       <div className="controls-guide">
         <span><kbd>←</kbd><kbd>→</kbd> / <kbd>A</kbd><kbd>D</kbd> move</span>
         <span><kbd>↑</kbd> / <kbd>W</kbd> / <kbd>SPACE</kbd> jump</span>
         <span><kbd>J</kbd> / <kbd>Z</kbd> / click — attack</span>
         <span><kbd>1</kbd>–<kbd>4</kbd> answer math</span>
       </div>
+      )}
     </div>
   );
 }

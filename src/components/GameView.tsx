@@ -5,6 +5,9 @@ import { sfx } from "../game/AudioManager";
 import { LEVELS } from "../game/levels/levelData";
 import { HUD } from "./HUD";
 import { MathModal } from "./MathModal";
+import { TouchControls } from "./TouchControls";
+import { useIsTouch } from "../useIsTouch";
+import { HEROES } from "../game/heroes";
 
 type Props = {
   level: number;
@@ -18,6 +21,7 @@ export function GameView({ level, hero, score, onComplete, onQuit }: Props) {
   const host = useRef<HTMLDivElement>(null);
   const [attempt, setAttempt] = useState(0);
   const [over, setOver] = useState<number | null>(null);
+  const isTouch = useIsTouch();
 
   useEffect(() => {
     if (!host.current) return;
@@ -49,9 +53,11 @@ export function GameView({ level, hero, score, onComplete, onQuit }: Props) {
   }, [over]);
 
   return (
-    <div className="screen game-screen">
+    <div className={`screen game-screen ${isTouch ? "is-touch" : ""}`}>
       <div className="game-host" ref={host} />
+      {isTouch && <div className="rotate-hint">📱↻ Turn your phone sideways for a bigger view</div>}
       <HUD key={`hud-${attempt}`} />
+      {isTouch && over === null && <TouchControls attackLabel={HEROES[hero].id === "leica" ? "BARK" : "ZAP"} />}
       <MathModal level={level} />
       {over !== null && (
         <div className="overlay">

@@ -207,3 +207,77 @@ kbd {
 .overlay-score { font-family: var(--pixel-font); font-size: 14px !important; color: var(--gold); }
 .overlay-actions { display: flex; gap: 12px; justify-content: center; flex-wrap: wrap; }
 .pixel-btn.ghost { background: #2b1a6b; color: var(--ink); box-shadow: 0 -4px 0 0 #1a1040 inset, 4px 4px 0 0 #000; }
+
+/* ── Touch controls (phones/tablets only) ── */
+.game-screen.is-touch, .touch-controls * { touch-action: none; -webkit-user-select: none; user-select: none; -webkit-touch-callout: none; }
+.touch-controls {
+  position: absolute; left: 0; right: 0; bottom: 0;
+  display: flex; justify-content: space-between; align-items: flex-end;
+  padding: 0 max(16px, env(safe-area-inset-right)) max(16px, env(safe-area-inset-bottom)) max(16px, env(safe-area-inset-left));
+  pointer-events: none;
+}
+.touch-pad, .touch-btn { pointer-events: auto; }
+.touch-pad {
+  display: flex; justify-content: space-between; align-items: center;
+  width: clamp(150px, 30vw, 220px); height: clamp(72px, 15vw, 96px);
+  background: rgba(11, 8, 32, 0.45); border: 3px solid rgba(189, 243, 255, 0.45);
+  border-radius: 48px; padding: 0 18px;
+}
+.touch-pad span { font-size: clamp(26px, 6vw, 36px); color: rgba(255, 255, 255, 0.55); transition: transform 0.05s; }
+.touch-pad span.on { color: var(--cyan); transform: scale(1.25); }
+.touch-buttons { display: flex; gap: 14px; align-items: flex-end; }
+.touch-btn {
+  width: clamp(68px, 16vw, 92px); height: clamp(68px, 16vw, 92px); border-radius: 50%;
+  font-family: var(--pixel-font); font-size: clamp(10px, 2.4vw, 13px); color: #fff;
+  border: 3px solid rgba(255, 255, 255, 0.55);
+}
+.touch-btn.jump { background: rgba(90, 209, 255, 0.45); margin-bottom: 26px; }
+.touch-btn.attack { background: rgba(255, 210, 63, 0.45); }
+.touch-btn:active { transform: scale(0.92); filter: brightness(1.4); }
+
+/* Phone held upright: the game is letterboxed, so suggest turning it sideways */
+.is-touch .rotate-hint { display: none; }
+@media (orientation: portrait) {
+  .is-touch .rotate-hint {
+    display: block; position: absolute; top: 18%; left: 50%; transform: translateX(-50%);
+    font-family: var(--pixel-font); font-size: 11px; color: var(--muted); text-align: center; width: 90%;
+    pointer-events: none;
+  }
+}
+/* keep the boss bar above the controls on phones */
+.is-touch .boss-bar { bottom: auto; top: 76px; }
+
+/* ── Small screens ─────────────────────── */
+@media (max-width: 640px) {
+  .hud-center { top: 46px; }
+  .hud-power { top: 80px; }
+}
+/* short screens: phones held sideways */
+@media (max-height: 500px) {
+  .cutscene { padding: 10px 16px 8px; gap: 6px; }
+  .cut-stage { gap: 8px; width: min(1000px, 100%); }
+  .cut-art { height: 52vh; box-shadow: 0 0 0 3px #000, 0 0 0 5px var(--purple), 6px 6px 0 5px #000; }
+  .cut-big { padding: 4vh 0 0; }
+  .cut-caption { padding: 8px 16px; border-width: 3px; }
+  .cut-caption p { font-size: clamp(15px, 4.2vh, 20px); line-height: 1.35; }
+  .cut-bottom { gap: 4px; }
+  .cut-dots span { width: 8px; height: 8px; }
+  .skip-btn { top: 8px; right: 8px; padding: 6px 8px; font-size: 9px; }
+
+  .select-screen { gap: 8px; padding: 8px 16px; }
+  .select-title { font-size: 16px; }
+  .hero-card { padding: 8px 12px 10px; gap: 4px; width: min(300px, 42vw); }
+  .hero-card img { width: auto; height: 30vh; }
+  .hero-card.selected { transform: translateY(-3px); }
+  .hero-name { font-size: 14px; }
+  .hero-tag { font-size: 14px; }
+  .hero-attack { font-size: 10px; margin: 0; }
+  .hero-info { display: none; }
+  .controls-guide { font-size: 13px; }
+
+  .math-card { padding: 12px 16px; gap: 8px; }
+  .math-q { font-size: 28px; padding: 0; }
+  .math-choice { padding: 10px; font-size: 22px; }
+  .math-status { font-size: 15px; }
+  .overlay-card { padding: 16px; gap: 8px; }
+}

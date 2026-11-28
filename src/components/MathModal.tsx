@@ -2,6 +2,7 @@ import { useEffect, useState } from "react";
 import { EventBus } from "../game/EventBus";
 import { makeProblem, type Problem } from "../game/math";
 import { sfx } from "../game/AudioManager";
+import { useIsTouch } from "../useIsTouch";
 
 export function MathModal({ level }: { level: number }) {
   const [open, setOpen] = useState(false);
@@ -9,6 +10,7 @@ export function MathModal({ level }: { level: number }) {
   const [wrong, setWrong] = useState<number[]>([]);
   const [solved, setSolved] = useState(false);
   const [shake, setShake] = useState(0);
+  const isTouch = useIsTouch();
 
   useEffect(() => {
     const onOpen = () => {
@@ -66,7 +68,7 @@ export function MathModal({ level }: { level: number }) {
               onClick={() => pick(c)}
               disabled={wrong.includes(c)}
             >
-              <span className="math-key">{i + 1}</span>
+              {!isTouch && <span className="math-key">{i + 1}</span>}
               {c}
             </button>
           ))}
@@ -81,7 +83,7 @@ export function MathModal({ level }: { level: number }) {
             EventBus.emit("math-cancel");
           }}
         >
-          Leave (Esc)
+          {isTouch ? "Leave" : "Leave (Esc)"}
         </button>
       </div>
     </div>

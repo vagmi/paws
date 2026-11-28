@@ -1,6 +1,7 @@
 import { useCallback, useEffect, useState } from "react";
 import { sfx } from "../game/AudioManager";
 import type { Panel } from "../game/story";
+import { useIsTouch } from "../useIsTouch";
 
 type Props = {
   panels: Panel[];
@@ -12,6 +13,7 @@ type Props = {
 const CPS = 45; // typewriter characters per second
 
 export function Cutscene({ panels, nebula, onDone, footer }: Props) {
+  const isTouch = useIsTouch();
   const [i, setI] = useState(0);
   const [shown, setShown] = useState(0);
   const panel = panels[i];
@@ -90,7 +92,7 @@ export function Cutscene({ panels, nebula, onDone, footer }: Props) {
           ))}
         </div>
         <div className={`cut-hint ${typing ? "dim" : ""}`}>
-          {typing ? "…" : i + 1 < panels.length ? "▶ Click or press SPACE" : "▶ Click or press SPACE to continue"}
+          {typing ? "…" : isTouch ? (i + 1 < panels.length ? "▶ Tap to continue" : "▶ Tap to finish") : i + 1 < panels.length ? "▶ Click or press SPACE" : "▶ Click or press SPACE to continue"}
         </div>
       </div>
     </div>

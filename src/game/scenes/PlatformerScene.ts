@@ -4,6 +4,8 @@ import { ENEMY_ART, HERO_ART, POWER_ART, exitGate, preloadAll, wormhole, wormhol
 import { HEROES, type HeroStats } from "../heroes";
 import { LEVELS, TILE } from "../levels/levelData";
 import { sfx } from "../AudioManager";
+import { isTouchDevice } from "../../useIsTouch";
+import { resetTouchInput, touchInput as touch } from "../touchInput";
 
 export type LevelInit = { level: number; hero: HeroId; score: number };
 
@@ -222,7 +224,7 @@ export class PlatformerScene extends Phaser.Scene {
     const kb = this.input.keyboard!;
     this.cursors = kb.createCursorKeys();
     this.keys = kb.addKeys("W,A,S,D,J,Z,K,ENTER,SPACE") as Record<string, Phaser.Input.Keyboard.Key>;
-    this.input.on("pointerdown", () => this.tryShoot());
+    if (!isTouchDevice()) this.input.on("pointerdown", () => this.tryShoot()); // phones use the ATTACK button
     // fire on keydown too, so even a super-quick tap always shoots (holding auto-fires in update)
     for (const k of ["J", "Z", "ENTER"]) kb.on(`keydown-${k}`, () => this.tryShoot());
 
@@ -343,15 +345,18 @@ export class PlatformerScene extends Phaser.Scene {
 
   private updatePlayer(time: number) {
     const k = this.keys;
-    const left = this.cursors.left.isDown || k.A.isDown;
-    const right = this.cursors.right.isDown || k.D.isDown;
+    const left = this.cursors.left.isDown || k.A.isDown || touch.left;
+    const right = this.cursors.right.isDown || k.D.isDown || touch.right;
     const jumpPressed =
       Phaser.Input.Keyboard.JustDown(this.cursors.up) ||
       Phaser.Input.Keyboard.JustDown(k.W) ||
       Phaser.Input.Keyboard.JustDown(k.SPACE) ||
-      Phaser.Input.Keyboard.JustDown(k.K);
-    const jumpHeld = this.cursors.up.isDown || k.W.isDown || k.SPACE.isDown || k.K.isDown;
-    const shoot = k.J.isDown || k.Z.isDown || k.ENTER.isDown;
+      Phaser.Input.Keyboard.JustDown(k.K) ||
+      touch.jumpPressed;
+    touch.jumpPressed = false;
+    const jumpHeld = this.cursors.up.isDown || k.W.isDown || k.SPACE.isDown || k.K.isDown || touch.jumpHeld;
+    const shoot = k.J.isDown || k.Z.isDown || k.ENTER.isDown || touch.shootHeld || touch.shootPressed;
+    touch.shootPressed = false;
 
     const b = this.pBody;
     const onGround = b.blocked.down || b.touching.down;
@@ -708,6 +713,7 @@ export class PlatformerScene extends Phaser.Scene {
     this.frozen = false;
     this.physics.resume();
     this.input.keyboard?.resetKeys();
+    resetTouchInput();
   }
 
   private onWormholeSolved() {
