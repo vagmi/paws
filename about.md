@@ -27,7 +27,7 @@ A 10 year old is presenting so keep it appropriate.
 Build a 2D pixel-art side-scrolling action-platformer with educational math puzzles, built for a 4-hour hackathon.
 - **Stack**: Vite + React + TypeScript + Phaser
 - **Hosting**: Client-only static SPA deployed on Cloudflare Pages (`npm run build` -> `dist/`, zero backend).
-- **Art**: Pixel art created externally in `pixart-editor` (exported as PNGs/spritesheets into `public/assets/`). **CRITICAL**: Generate crisp procedural pixel-art placeholder textures in Phaser (`scene.textures.generate` / `createCanvas`) on boot so the game is 100% playable immediately before custom PNGs are dropped in.
+- **Art**: Pixel art created externally in `pixart-editor` (exported as PNGs/spritesheets into `assets/`). **CRITICAL**: Generate crisp procedural pixel-art placeholder textures in Phaser (`scene.textures.generate` / `createCanvas`) on boot so the game is 100% playable immediately before custom PNGs are dropped in.
 - **Audio**: Sound effects and music from Freesound placed in `public/audio/`. Include a Web Audio API retro synth fallback so every jump, zap, and wormhole fix makes sound even before audio files are added.
 
 ---

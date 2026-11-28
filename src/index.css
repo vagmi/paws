@@ -87,3 +87,6 @@ body {
 @media (prefers-reduced-motion: reduce) {
   *, *::before, *::after { animation: none !important; transition: none !important; }
 }
+
+/* Buttons don't inherit font settings; keep Pixelify's "fi" glyph off everywhere */
+button { font-variant-ligatures: none; }
